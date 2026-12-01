@@ -20,6 +20,6 @@ cd Offensive-Crab-Doc
 
 # Documentation
 
-# Star History
+# 🌠 Star History
 
 [![Star History Chart](https://api.star-history.com/svg?repos=Iankulani/Offensive-Crab-Doc&type=Date)](https://star-history.com/#Iankulani/Offensive-Crab-Doc&Date)
